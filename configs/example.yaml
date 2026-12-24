@@ -1,0 +1,42 @@
+# Interface example only. This is not the paper training configuration.
+# Required values are null and must be supplied by the user.
+model:
+  class: HighTopoFlow
+  autoencoder_ckpt: null
+  autoencoder_no_randomness: null
+  hidden_size: null
+  num_steps: null
+  n_layers: null
+  flow_matching_opt: {}
+  enhanced_edge_opt: {}
+  prompt_opt: {}
+dataset:
+  train:
+    class: PromptDataset
+    mmap_dir: null
+    backbone_only: null
+    mixed_topology_training: null
+    topology_manifest: null
+  valid:
+    class: PromptDataset
+    mmap_dir: null
+    backbone_only: null
+    mixed_topology_training: null
+    topology_manifest: null
+dataloader:
+  batch_size: null
+  num_workers: null
+trainer:
+  class: LDMTrainer
+  criterion: Loss
+  config:
+    max_epoch: null
+    val_freq: null
+    patience: null
+    metric_min_better: null
+    save_dir: null
+    save_topk: null
+    optimizer:
+      class: null
+# Add an external load_ckpt for weights-only fine-tuning.
+# Optimizer, scheduler, loss weights and sampling choices require an author-supplied configuration.

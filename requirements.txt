@@ -1,0 +1,13 @@
+# Runtime dependencies inferred from retained source imports.
+# Select compatible torch and torch-scatter builds for your platform.
+torch
+torch-scatter
+numpy
+scipy
+biopython
+PyYAML
+tqdm
+sympy
+tensorboard
+# Optional text-guidance branch only. Omit if text_guidance is unset.
+transformers
